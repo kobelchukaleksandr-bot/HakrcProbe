@@ -1,0 +1,68 @@
+__________________________________________________________________________
+Ножка| 	Вывод МК 	Сигнал 	       Назначение                                       
+--------------------------------------------------------------------------
+1	VBAT           VBAT	       |Питание резервных часов (RTC)                      
+2	PC13	       ?               |?
+3	PC14	       SDCARD_CS       |MicroSD
+4	PC15	       BEEPER	       |буззер
+5	PH0 / OSC_IN   OSC_IN          |Кварцевый резонатор (вход 8 МГц)
+6	PH1 / OSC_OUT  OSC_OUT         |Кварцевый резонатор (выход 8 МГц)
+7	NRST	       NRST	       |Аппаратный сброс
+8	PC0	       ADC_VBAT	       |Измерение напряжения батареи
+9	PC1	       ADC_CURR	       |Измерение тока с датчика
+10	PC2	       PINIO1	       | C1 / C2
+11	PC3	       PINIO2	       |VTX или доп. нагрузка
+12	VSSA	       VSSA	       |земля
+13	VDDA	       VDDA	       |питание +3.3В
+14	PA0	       UART4_TX	       |TX4
+15	PA1	       UART4_RX	       |RX4
+16	PA2	       UART2_TX	       |TX2
+17	PA3	       UART2_RX	       |RX2 
+18	VSS	       VSS	       |земля
+19	VDD	       VDD	       |питание +3.3В
+20	PA4	       IMU_CS	       |ICM-42688-P
+21	PA5	       SPI1_SCK	       |гироскопа
+22	PA6	       SPI1_MISO       |гироскопа
+23	PA7	       SPI1_MOSI       |гироскопу
+24	PC4	       ADC_RSSI        |RSSI
+25	PC5	       ADC_AIRSPEED    |AIR
+26	PB0	       s 3	       |s3
+27	PB1	       s 4	       |s4
+28	PB2 / BOOT1    BOOT1	       |Подтянут к земле через резистор
+29	PB10	       s7	       |s7
+30	PB11	       s8	       |s8
+31	VCAP_1	       VCAP_1	       |Конденсатор стабилизатора ядра (2.2 мкФ на землю)
+32	VDD	       VDD	       |питание +3.3В
+33	PB12	       OSD_CS	       |Выбор чипа экранного меню AT7456E
+34	PB13	       SPI2_SCK	       |OSD
+35	PB14	       S10             |s10
+36	PB15	       s11             |s11
+37	PC6	       UART6_TX	       |TX6
+38	PC7	       UART6_RX	       |RX6
+39	PC8	       s5	       |s5
+40	PC9	       s6	       |s6
+41	PA8	       ?	       |?
+42	PA9	       UART1_TX	       |TX1
+43	PA10	       UART1_RX	       |RX1
+44	PA11	       USB_D-	       |D- разъема USB
+45	PA12	       USB_D+	       |D+ разъема USB
+46	PA13 /SWDIO    LED_BLUE	       |своя отладка SWDIO
+47	VCAP_2	       VCAP_2	       |(2.2 мкФ на землю)
+48	VDD	       VDD	       | +3.3В
+49	PA14 /SWCLK    LED_GREEN       |своя отладка SWCLK
+50	PA15	       s9              |s9
+51	PC10	       UART3_TX	       |TX3
+52	PC11	       UART3_RX	       |RX3
+53	PC12	       UART5_TX	       |TX5
+54	PD2	       UART5_RX	       |RX5
+55	PB3	       SPI3_SCK	       |MicroSD
+56	PB4	       SPI3_MISO       |MicroSD
+57	PB5	       SPI3_MOSI       |MicroSD
+58	PB6	       s2	       |s2
+59	PB7	       s1	       |s1
+60	BOOT0	       BOOT0	       |(кнопка BOOT)
+61	PB8	       I2C1_SCL	       |SCL
+62	PB9	       I2C1_SDA	       |SDA
+63	VSS	       VSS	       |Цифровая земля
+64	VDD	       VDD	       |Цифровое питание +3.3В
+----------------------------------------------------------------------------------------------

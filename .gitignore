@@ -1,0 +1,15 @@
+# Build
+firmware/build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Editor/OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Target firmware dumps (do not commit)
+dumps/

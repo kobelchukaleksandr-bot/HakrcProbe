@@ -1,0 +1,22 @@
+name: build
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ARM toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi
+
+      - name: Host CRC test
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror tests/test_crc32.c -o /tmp/test_crc32
+          /tmp/test_crc32
+
+      - name: Firmware build
+        run: make -C firmware -j4
